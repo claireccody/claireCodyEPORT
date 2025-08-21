@@ -4,8 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Claire Cody</title>
-    <link rel="stylesheet" href="style.css">
-<script src="https://kit.fontawesome.com/ff325f6dbb.js" crossorigin="anonymous"></script>  </head>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/ff325f6dbb.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
   <body>
     <section id="landing-page">
       <nav>
@@ -34,25 +38,95 @@
               >Contact</a
             >
           </li>
-                   <li class="nav__link">
+          <li class="nav__link">
             <a
               href="#"
               class="nav__link--anchor link__hover-effect link__hover-effect--black"
-              ><i class="fa-solid fa-circle-half-stroke"></i></a
-            >
+              ><i class="fa-solid fa-circle-half-stroke"></i
+            ></a>
           </li>
         </ul>
       </nav>
-    <header class="header">
-      <div class="header__content">
-        <h1 class="title">Hey</h1>
-       <h1 class="title indigo">I'm Claire!</h1>
-       <p class="header__para">
-        I am a <strong class="indigo">Digital Designer & Frontend Developer</strong> with a strong passion for building creatively aesthetic and unique web applications. <br>
-        Here's a bit more <strong class="indigo">about me</strong>!
-       </p>
+      <header class="header">
+        <div class="header__content">
+          <h1 class="title">Hey</h1>
+          <h1 class="title indigo">I'm Claire!</h1>
+          <p class="header__para">
+            I am a
+            <strong class="indigo"
+              >Digital Designer & Frontend Developer</strong
+            >
+            with a strong passion for creating uniquely aesthetic web
+            applications. <br />
+            Here's a bit more <strong class="indigo">about me</strong>!
+          </p>
+          <div class="social__list">
+            <a href="" class="social__link click">
+              <!-- icon for something RESUME-->
+            </a>
+            <a href="" class="social__link click">
+              <!-- icon for something EMAIL-->
+            </a>
+            <a
+              href="./assets/Resume_250717.pdf"
+              target="_blank"
+              class="social__link click"
+            >
+              <!-- icon for something CAT?-->
+            </a>
+            <a href="" class="social__link click">
+              <!-- icon for something github-->
+            </a>
+          </div>
+        </div>
+      </header>
+      <button class="mail__btn click">
+        <i class="fa-solid fa-envelope"></i>
+      </button>
+      <a href="#projects" class="scroll">
+        <div class="scroll__icon click"></div>
+      </a>
+    </section>
+    <section id="projects">
+      <div class="container">
+        <div class="row">
+          <h1 class="section__title">
+            Here are some of my <span class="indigo">projects</span>
+          </h1>
+          <ul class="project__list">
+            <li class="project">
+              <div class="project__wrapper">
+                <img
+                  src="./assets/blinker mockup.png"
+                  alt=""
+                  class="project__img"
+                />
+                <div class="project__wrapper--bg"></div>
+                <div class="project__description">
+                  <h3 class="project__description--title">PROJECT 1</h3>
+                  <h4 class="project__description--sub-title">
+                    Html, CSS, JavaScript
+                  </h4>
+                  <p class="project__description--para">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Eligendi sit, impedit fugit, excepturi repellat dolores
+                    distinctio nobis qui facilis quibusdam, neque molestiae
+                    asperiores beatae alias?
+                  </p>
+                  <div class="project__description--links">
+                    <a href="" class="project__description--link">
+                      <i class="fab fa-github"></i>
+                    </a>
+                    <a href="" class="project__description--link">
+                      <i class="fas fa-link"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
       </div>
-    </header>
     </section>
   </body>
 </html>
