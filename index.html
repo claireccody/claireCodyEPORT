@@ -31,14 +31,14 @@
               >Projects</a
             >
           </li>
-          <li class="nav__link">
+          <li class="nav__link"  onclick="toggleModal()">
             <a
               href="#"
               class="nav__link--anchor link__hover-effect link__hover-effect--black"
               >Contact</a
             >
           </li>
-          <li class="nav__link">
+          <li class="nav__link" onclick="toggleContrast()">
             <a
               href="#"
               class="nav__link--anchor link__hover-effect link__hover-effect--black"
@@ -50,7 +50,7 @@
       <header class="header">
         <div class="header__content">
           <h1 class="title">Hey</h1>
-          <h1 class="title indigo">I'm Claire!</h1>
+          <h1 class="indigo title">I'm Claire!</h1>
           <p class="header__para">
             I am a
             <strong class="indigo"
@@ -58,7 +58,7 @@
             >
             with a strong passion for creating uniquely aesthetic web
             applications. <br />
-            Here's a bit more <strong class="indigo">about me</strong>!
+            Here's a bit more <b class="indigo toggle">about me</b>!
           </p>
           <div class="social__list">
             <a href="" class="social__link click">
@@ -80,7 +80,7 @@
           </div>
         </div>
       </header>
-      <button class="mail__btn click">
+      <button class="mail__btn click" onclick="toggleModal()">
         <i class="fa-solid fa-envelope"></i>
       </button>
       <a href="#projects" class="scroll">
@@ -188,4 +188,5 @@
       </div>
     </footer>
   </body>
+  <script src="./index.js"></script>
 </html>

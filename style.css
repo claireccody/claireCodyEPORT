@@ -25,7 +25,10 @@ button{
 }
 section{
     background-color: rgb(220, 215, 240);
+    transition: all 300ms ease;
 }
+
+
 
 .container{
     padding: 50px 0;
@@ -62,6 +65,8 @@ section{
 .indigo{
     color:rgb(38, 19, 124);
 }
+
+
 
 .mail__btn{
     width: 50px;
@@ -145,6 +150,21 @@ section{
     .link__hover-effect--black:after{
         color: #242424;
     }
+
+
+    nav,
+    .scroll,
+    .header{
+        opacity: 1;
+        transition: all 600ms 800ms;
+    }
+
+    .modal--open    nav,
+    .modal--open .scroll,
+    .modal--open .header{
+        opacity: 0;
+        transform: all 400ms;
+    }
 /*
 
 NAVIGATION
@@ -186,6 +206,48 @@ nav {
 .fa-solid{
     color: black;
     font-size: 20px;
+}
+
+.dark-theme .title,
+.dark-theme .section__title,
+.dark-theme .section__sub-title,
+.dark-theme .nav__link--anchor,
+.dark-theme .fa-adjust,
+.dark-theme .header__para{
+    
+    color:white;
+
+}
+
+.dark-theme section{
+background-color: #242424;
+}
+
+.dark-theme #personal-logo{
+    filter: none;
+
+}
+
+.dark-theme .scroll__icon{
+    border-color: white;
+}
+
+.dark-theme .scroll__icon:after,
+.dark-theme .link__hover-effect--black:after{
+    background-color: white;
+}
+
+.dark-theme .link__hover-effect--white:after{
+    background-color: #242424;
+}
+
+.dark-theme .indigo{
+    filter: invert(1);
+}
+
+.dark-theme .mail__btn{
+    background-color: white;
+    color: #242424;
 }
 
 /*
@@ -250,21 +312,48 @@ MODAL
     border-radius: 20px;
     overflow: hidden;
     display: flex;
+    opacity: 0;
+    transition: all 400ms ease;
+    z-index: -1;
 }
+
+.modal--open .modal{
+    z-index: 60 !important;
+    box-shadow: 0 20px 80px 0 rgb(0, 0, 0, 0.55);
+    opacity: 1;
+    /* display: none; */
+    transition: all 400ms ease;
+}
+
+.modal__contact{
+    transform: translateX(110%);
+
+}
+.modal__about{
+    background-color: rgb(245, 245,245);
+    transform: translateX(-110%);
+}
+.modal--open .modal__about,
+.modal--open .modal__contact{
+    transform: translateX(0%);
+
+}
+
+
 
 .modal__half{
     width: 50%;
     padding: 40px 72px;
+    transition: all 400ms ease-in;
 }
 
-.modal__about{
-    background-color: rgb(245, 245,245);
-}
 
 .modal__contact{
     background-color: #242424;
     color:white;
 }
+
+
 
 .modal__languages{
     display: flex;
